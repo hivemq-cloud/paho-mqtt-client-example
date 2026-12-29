@@ -1,5 +1,9 @@
 # Paho MQTT Client Example
 
+> [!WARNING]
+> **This example is deprecated and no longer maintained.** This repository will be archived on 15 February 2027.
+> To get started with HiveMQ Cloud, use the [HiveMQ Cloud quick start guide](https://docs.hivemq.com/hivemq-cloud/quick-start-guide.html).
+
 ## Overview
 This is an MQTT client example project that showcases how you can use HiveMQ Cloud with the Eclipse Paho Python Client. The example project covers the basic MQTT functionality: Connecting MQTT clients to your HiveMQ Cloud cluster, subscribing to topics and publishing data (sending and receiving messages using the MQTT protocol).
 
